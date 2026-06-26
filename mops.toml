@@ -1,0 +1,5 @@
+[toolchain]
+moc = "1.7.0"
+
+[canisters.backend]
+main = "src/backend/main.mo"
